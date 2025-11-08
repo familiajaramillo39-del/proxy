@@ -1,6 +1,6 @@
 module github.com/bluenviron/mediamtx
 
-go 1.20
+go 1.21
 
 require (
 	code.cloudfoundry.org/bytefmt v0.0.0
@@ -19,11 +19,11 @@ require (
 	github.com/notedit/rtmp v0.0.2
 	github.com/pion/ice/v2 v2.3.9
 	github.com/pion/interceptor v0.1.17
-	github.com/pion/rtcp v1.2.10
+	github.com/pion/rtcp v1.2.16
 	github.com/pion/rtp v1.8.1
 	github.com/pion/sdp/v3 v3.0.6
 	github.com/pion/webrtc/v3 v3.2.14
-	github.com/stretchr/testify v1.8.4
+	github.com/stretchr/testify v1.11.1
 	golang.org/x/crypto v0.11.0
 	golang.org/x/net v0.13.0
 	golang.org/x/term v0.11.0
